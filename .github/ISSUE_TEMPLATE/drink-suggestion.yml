@@ -1,0 +1,52 @@
+name: Drink suggestion
+description: Suggest a drink for the shared catalog
+title: "Drink suggestion: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Please share only the drink's details, and nothing about yourself or your drinking.
+        A drink is added only when its details can be confirmed from sources online.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: maker
+    attributes:
+      label: Brand or maker
+      description: Leave blank for a generic drink or a cocktail.
+  - type: input
+    id: kind
+    attributes:
+      label: Kind
+      description: beer, wine, liquor, cocktail, seltzer or other
+    validations:
+      required: true
+  - type: input
+    id: abv
+    attributes:
+      label: ABV %
+      placeholder: "5.0"
+  - type: input
+    id: serving_oz
+    attributes:
+      label: Serving size (fl oz)
+      placeholder: "12"
+  - type: input
+    id: calories
+    attributes:
+      label: Calories per serving
+      placeholder: "150"
+  - type: textarea
+    id: ingredients
+    attributes:
+      label: Ingredients
+      description: Cocktails only. One per line, with fluid ounces.
+  - type: input
+    id: source
+    attributes:
+      label: Link to a source
+      description: The maker's own page is best.
