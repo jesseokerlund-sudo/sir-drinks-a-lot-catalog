@@ -1,0 +1,2811 @@
+{
+  "drinks" : [
+    {
+      "abv" : 5,
+      "calories" : 153,
+      "category" : "beer",
+      "icon" : "mug",
+      "id" : "beer-regular",
+      "name" : "Regular beer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 103,
+      "category" : "beer",
+      "icon" : "mug",
+      "id" : "beer-light",
+      "name" : "Light beer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 204,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-pint-regular",
+      "name" : "Regular beer, pint",
+      "ounces" : 16
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 137,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-pint-light",
+      "name" : "Light beer, pint",
+      "ounces" : 16
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 267,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-pint-ipa",
+      "name" : "IPA, pint",
+      "ounces" : 16
+    },
+    {
+      "abv" : 0.4,
+      "calories" : 70,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "beer-na",
+      "name" : "Non-alcoholic beer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "mug",
+      "id" : "beer-lager",
+      "name" : "Lager or pilsner",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.4,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "mug",
+      "id" : "beer-amber",
+      "name" : "Amber or red ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "mug",
+      "id" : "beer-pale-ale",
+      "name" : "Pale ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 200,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-ipa",
+      "name" : "IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-session-ipa",
+      "name" : "Session IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.7,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-hazy-ipa",
+      "name" : "Hazy IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8.5,
+      "calories" : 255,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-double-ipa",
+      "name" : "Double IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.2,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-wheat",
+      "name" : "Wheat beer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.8,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-sour",
+      "name" : "Sour or gose",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.2,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "mug",
+      "id" : "beer-brown",
+      "name" : "Brown ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6,
+      "calories" : 200,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "beer-porter",
+      "name" : "Porter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "beer-stout",
+      "name" : "Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 10,
+      "calories" : 320,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "beer-imperial-stout",
+      "name" : "Imperial stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8.5,
+      "calories" : 240,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-belgian-tripel",
+      "name" : "Belgian tripel",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "beer-saison",
+      "name" : "Saison",
+      "ounces" : 12
+    },
+    {
+      "abv" : 10.5,
+      "calories" : 325,
+      "category" : "beer",
+      "icon" : "mug",
+      "id" : "beer-barleywine",
+      "name" : "Barleywine",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.1,
+      "calories" : 99,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "amstel-light",
+      "name" : "Amstel Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 3.7,
+      "calories" : 110,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bells-light-hearted",
+      "name" : "Bell's Light Hearted",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bells-two-hearted",
+      "name" : "Bell's Two Hearted",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.4,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "pint",
+      "id" : "blue-moon",
+      "name" : "Blue Moon Belgian White",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4,
+      "calories" : 100,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "blue-moon-lightsky",
+      "name" : "Blue Moon LightSky",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 110,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bud-light",
+      "name" : "Bud Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4,
+      "calories" : 80,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bud-light-next",
+      "name" : "Bud Light Next",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "bud-light-platinum",
+      "name" : "Bud Light Platinum",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 146,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "budweiser",
+      "name" : "Budweiser",
+      "ounces" : 12
+    },
+    {
+      "abv" : 2.4,
+      "calories" : 55,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bud-select-55",
+      "name" : "Budweiser Select 55",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.3,
+      "calories" : 114,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "busch",
+      "name" : "Busch",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.1,
+      "calories" : 95,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "busch-light",
+      "name" : "Busch Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 147,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "coors-banquet",
+      "name" : "Coors Banquet",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 102,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "coors-light",
+      "name" : "Coors Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.6,
+      "calories" : 148,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "corona-extra",
+      "name" : "Corona Extra",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.1,
+      "calories" : 99,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "corona-light",
+      "name" : "Corona Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4,
+      "calories" : 90,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "corona-premier",
+      "name" : "Corona Premier",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6,
+      "calories" : 209,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "dogfish-60",
+      "name" : "Dogfish Head 60 Minute IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.9,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "dogfish-seaquench",
+      "name" : "Dogfish Head SeaQuench Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4,
+      "calories" : 100,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "dogfish-slightly-mighty",
+      "name" : "Dogfish Head Slightly Mighty",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 130,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "dos-equis",
+      "name" : "Dos Equis Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.2,
+      "calories" : 160,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "fat-tire",
+      "name" : "Fat Tire Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "founders-all-day",
+      "name" : "Founders All Day IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 230,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "founders-porter",
+      "name" : "Founders Porter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 125,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "guinness",
+      "name" : "Guinness Draught",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 167,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "guinness-pint",
+      "name" : "Guinness Draught, pint",
+      "ounces" : 16
+    },
+    {
+      "abv" : 5,
+      "calories" : 153,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "guinness-extra",
+      "name" : "Guinness Extra Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 142,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "heineken",
+      "name" : "Heineken",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.2,
+      "calories" : 194,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "lagunitas-ipa",
+      "name" : "Lagunitas IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4,
+      "calories" : 100,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "lagunitas-daytime",
+      "name" : "Lagunitas DayTime IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 152,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "leinenkugel-original",
+      "name" : "Leinenkugel's Original",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 95,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "michelob-ultra",
+      "name" : "Michelob Ultra",
+      "ounces" : 12
+    },
+    {
+      "abv" : 2.8,
+      "calories" : 64,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "miller-64",
+      "name" : "Miller 64",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.6,
+      "calories" : 141,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "miller-high-life",
+      "name" : "Miller High Life",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 96,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "miller-lite",
+      "name" : "Miller Lite",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.4,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "modelo-especial",
+      "name" : "Modelo Especial",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.4,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "modelo-negra",
+      "name" : "Negra Modelo",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 95,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "natural-light",
+      "name" : "Natural Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 144,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "pbr",
+      "name" : "Pabst Blue Ribbon",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.4,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "pacifico",
+      "name" : "Pacifico",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.1,
+      "calories" : 149,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "peroni",
+      "name" : "Peroni Nastro Azzurro",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.6,
+      "calories" : 142,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "rolling-rock",
+      "name" : "Rolling Rock Extra Pale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "sam-adams",
+      "name" : "Samuel Adams Boston Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.4,
+      "calories" : 142,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "shiner-bock",
+      "name" : "Shiner Bock",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.6,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "sierra-pale",
+      "name" : "Sierra Nevada Pale Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.7,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sierra-hazy",
+      "name" : "Sierra Nevada Hazy Little Thing",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.2,
+      "calories" : 240,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sierra-torpedo",
+      "name" : "Sierra Nevada Torpedo",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.2,
+      "calories" : 154,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "stella",
+      "name" : "Stella Artois",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "yuengling",
+      "name" : "Yuengling Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 13.5,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-red",
+      "name" : "Red wine",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 121,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-white",
+      "name" : "White wine",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-rose",
+      "id" : "wine-rose",
+      "name" : "Rosé",
+      "ounces" : 5
+    },
+    {
+      "abv" : 13.5,
+      "calories" : 122,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-cabernet",
+      "name" : "Cabernet Sauvignon",
+      "ounces" : 5
+    },
+    {
+      "abv" : 13.5,
+      "calories" : 122,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-merlot",
+      "name" : "Merlot",
+      "ounces" : 5
+    },
+    {
+      "abv" : 13,
+      "calories" : 121,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-pinot-noir",
+      "name" : "Pinot Noir",
+      "ounces" : 5
+    },
+    {
+      "abv" : 14,
+      "calories" : 122,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-syrah",
+      "name" : "Syrah or Shiraz",
+      "ounces" : 5
+    },
+    {
+      "abv" : 14,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-malbec",
+      "name" : "Malbec",
+      "ounces" : 5
+    },
+    {
+      "abv" : 14.5,
+      "calories" : 129,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-zinfandel",
+      "name" : "Zinfandel",
+      "ounces" : 5
+    },
+    {
+      "abv" : 13,
+      "calories" : 126,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-sangiovese",
+      "name" : "Chianti or Sangiovese",
+      "ounces" : 5
+    },
+    {
+      "abv" : 13.5,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-tempranillo",
+      "name" : "Tempranillo or Rioja",
+      "ounces" : 5
+    },
+    {
+      "abv" : 13.5,
+      "calories" : 123,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-chardonnay",
+      "name" : "Chardonnay",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 119,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-sauv-blanc",
+      "name" : "Sauvignon Blanc",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 122,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-pinot-grigio",
+      "name" : "Pinot Grigio",
+      "ounces" : 5
+    },
+    {
+      "abv" : 11.5,
+      "calories" : 118,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-riesling",
+      "name" : "Riesling",
+      "ounces" : 5
+    },
+    {
+      "abv" : 13,
+      "calories" : 119,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-gewurz",
+      "name" : "Gewürztraminer",
+      "ounces" : 5
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-moscato",
+      "name" : "Moscato",
+      "ounces" : 5
+    },
+    {
+      "abv" : 8.5,
+      "calories" : 80,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-light",
+      "name" : "Low-calorie wine",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12,
+      "calories" : 115,
+      "category" : "wine",
+      "icon" : "flute",
+      "id" : "wine-champagne",
+      "name" : "Champagne or sparkling",
+      "ounces" : 5
+    },
+    {
+      "abv" : 11,
+      "calories" : 110,
+      "category" : "wine",
+      "icon" : "flute",
+      "id" : "wine-prosecco",
+      "name" : "Prosecco",
+      "ounces" : 5
+    },
+    {
+      "abv" : 9,
+      "calories" : 190,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-sangria",
+      "name" : "Sangria",
+      "ounces" : 8
+    },
+    {
+      "abv" : 20,
+      "calories" : 165,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-port",
+      "name" : "Port",
+      "ounces" : 3.5
+    },
+    {
+      "abv" : 16,
+      "calories" : 120,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-sherry",
+      "name" : "Dry sherry",
+      "ounces" : 3.5
+    },
+    {
+      "abv" : 18,
+      "calories" : 165,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-dessert",
+      "name" : "Dessert wine",
+      "ounces" : 3.5
+    },
+    {
+      "abv" : 15,
+      "calories" : 230,
+      "category" : "wine",
+      "icon" : "shot",
+      "id" : "wine-sake",
+      "name" : "Sake",
+      "ounces" : 6
+    },
+    {
+      "abv" : 40,
+      "calories" : 97,
+      "category" : "spirit",
+      "icon" : "shot",
+      "id" : "spirit-vodka",
+      "name" : "Vodka shot",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 40,
+      "calories" : 97,
+      "category" : "spirit",
+      "icon" : "shot",
+      "id" : "spirit-gin",
+      "name" : "Gin shot",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 40,
+      "calories" : 97,
+      "category" : "spirit",
+      "icon" : "shot-amber",
+      "id" : "spirit-rum",
+      "name" : "Rum shot",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 40,
+      "calories" : 97,
+      "category" : "spirit",
+      "icon" : "shot",
+      "id" : "spirit-tequila",
+      "name" : "Tequila shot",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 42,
+      "calories" : 103,
+      "category" : "spirit",
+      "icon" : "shot",
+      "id" : "spirit-mezcal",
+      "name" : "Mezcal",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 40,
+      "calories" : 97,
+      "category" : "spirit",
+      "icon" : "rocks",
+      "id" : "spirit-whiskey",
+      "name" : "Whiskey",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 45,
+      "calories" : 110,
+      "category" : "spirit",
+      "icon" : "rocks",
+      "id" : "spirit-bourbon",
+      "name" : "Bourbon",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 45,
+      "calories" : 110,
+      "category" : "spirit",
+      "icon" : "rocks",
+      "id" : "spirit-rye",
+      "name" : "Rye whiskey",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 40,
+      "calories" : 97,
+      "category" : "spirit",
+      "icon" : "rocks",
+      "id" : "spirit-scotch",
+      "name" : "Scotch",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 40,
+      "calories" : 97,
+      "category" : "spirit",
+      "icon" : "rocks",
+      "id" : "spirit-irish",
+      "name" : "Irish whiskey",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 40,
+      "calories" : 97,
+      "category" : "spirit",
+      "icon" : "rocks",
+      "id" : "spirit-brandy",
+      "name" : "Brandy or cognac",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 50,
+      "calories" : 123,
+      "category" : "spirit",
+      "icon" : "shot-amber",
+      "id" : "spirit-100",
+      "name" : "100-proof liquor",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 40,
+      "calories" : 194,
+      "category" : "spirit",
+      "icon" : "rocks",
+      "id" : "spirit-double",
+      "name" : "Double pour, 80 proof",
+      "ounces" : 3
+    },
+    {
+      "abv" : 20,
+      "calories" : 120,
+      "category" : "spirit",
+      "icon" : "shot-amber",
+      "id" : "spirit-kahlua",
+      "name" : "Coffee liqueur",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 17,
+      "calories" : 140,
+      "category" : "spirit",
+      "icon" : "rocks",
+      "id" : "spirit-baileys",
+      "name" : "Irish cream",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 40,
+      "calories" : 140,
+      "category" : "spirit",
+      "icon" : "shot",
+      "id" : "spirit-cointreau",
+      "name" : "Orange liqueur",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 28,
+      "calories" : 158,
+      "category" : "spirit",
+      "icon" : "shot-amber",
+      "id" : "spirit-amaretto",
+      "name" : "Amaretto",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 38,
+      "calories" : 158,
+      "category" : "spirit",
+      "icon" : "shot",
+      "id" : "spirit-sambuca",
+      "name" : "Sambuca",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 35,
+      "calories" : 155,
+      "category" : "spirit",
+      "icon" : "shot-amber",
+      "id" : "spirit-herbal",
+      "name" : "Herbal liqueur",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 33,
+      "calories" : 108,
+      "category" : "spirit",
+      "icon" : "shot-amber",
+      "id" : "spirit-cinnamon",
+      "name" : "Cinnamon whisky",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 28,
+      "calories" : 150,
+      "category" : "spirit",
+      "icon" : "shot",
+      "id" : "spirit-limoncello",
+      "name" : "Limoncello",
+      "ounces" : 1.5
+    },
+    {
+      "abv" : 5,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "white-claw",
+      "name" : "White Claw",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8,
+      "calories" : 160,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "white-claw-surge",
+      "name" : "White Claw Surge",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "truly",
+      "name" : "Truly",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8,
+      "calories" : 220,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "truly-extra",
+      "name" : "Truly Extra",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "vizzy",
+      "name" : "Vizzy",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "bud-light-seltzer",
+      "name" : "Bud Light Seltzer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4,
+      "calories" : 80,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "spindrift-spiked",
+      "name" : "Spindrift Spiked",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "seltzer-hard",
+      "name" : "Hard seltzer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "vodka-soda-can",
+      "name" : "Canned vodka soda",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.9,
+      "calories" : 120,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "ranch-water-can",
+      "name" : "Canned ranch water",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 190,
+      "category" : "seltzer",
+      "icon" : "bottle",
+      "id" : "angry-orchard",
+      "name" : "Angry Orchard Crisp Apple",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 190,
+      "category" : "seltzer",
+      "icon" : "bottle",
+      "id" : "cider-regular",
+      "name" : "Hard cider",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 140,
+      "category" : "seltzer",
+      "icon" : "bottle",
+      "id" : "cider-dry",
+      "name" : "Dry hard cider",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 180,
+      "category" : "seltzer",
+      "icon" : "bottle",
+      "id" : "cider-stella",
+      "name" : "Stella Artois Cidre",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6,
+      "calories" : 150,
+      "category" : "seltzer",
+      "icon" : "can",
+      "id" : "kombucha-hard",
+      "name" : "Hard kombucha",
+      "ounces" : 12
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "margarita",
+      "id" : "margarita",
+      "name" : "Margarita",
+      "recipe" : [
+        {
+          "ingredientID" : "tequila",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "triple-sec",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "agave",
+          "ounces" : 0.25
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "margarita",
+      "id" : "margarita-frozen",
+      "name" : "Frozen margarita",
+      "recipe" : [
+        {
+          "ingredientID" : "tequila",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "triple-sec",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "marg-mix",
+          "ounces" : 6
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "margarita",
+      "id" : "margarita-skinny",
+      "name" : "Skinny margarita",
+      "recipe" : [
+        {
+          "ingredientID" : "tequila",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "orange-juice",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "club-soda",
+          "ounces" : 2
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball",
+      "id" : "ranch-water",
+      "name" : "Ranch water",
+      "recipe" : [
+        {
+          "ingredientID" : "tequila",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "club-soda",
+          "ounces" : 4
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball",
+      "id" : "paloma",
+      "name" : "Paloma",
+      "recipe" : [
+        {
+          "ingredientID" : "tequila",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "grapefruit-soda",
+          "ounces" : 4
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "tropical",
+      "id" : "tequila-sunrise",
+      "name" : "Tequila sunrise",
+      "recipe" : [
+        {
+          "ingredientID" : "tequila",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "orange-juice",
+          "ounces" : 4
+        },
+        {
+          "ingredientID" : "grenadine",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "rocks",
+      "id" : "old-fashioned",
+      "name" : "Old fashioned",
+      "recipe" : [
+        {
+          "ingredientID" : "bourbon",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.25
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "martini-red",
+      "id" : "manhattan",
+      "name" : "Manhattan",
+      "recipe" : [
+        {
+          "ingredientID" : "rye",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "vermouth-sweet",
+          "ounces" : 1
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "rocks",
+      "id" : "whiskey-sour",
+      "name" : "Whiskey sour",
+      "recipe" : [
+        {
+          "ingredientID" : "bourbon",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "lemon-juice",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "egg-white",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball-cola",
+      "id" : "whiskey-coke",
+      "name" : "Whiskey and cola",
+      "recipe" : [
+        {
+          "ingredientID" : "whiskey",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "cola",
+          "ounces" : 6
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball-cola",
+      "id" : "whiskey-diet",
+      "name" : "Whiskey and diet cola",
+      "recipe" : [
+        {
+          "ingredientID" : "whiskey",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "cola-diet",
+          "ounces" : 6
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball",
+      "id" : "whiskey-ginger",
+      "name" : "Whiskey ginger",
+      "recipe" : [
+        {
+          "ingredientID" : "whiskey",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "ginger-ale",
+          "ounces" : 6
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "copper",
+      "id" : "mint-julep",
+      "name" : "Mint julep",
+      "recipe" : [
+        {
+          "ingredientID" : "bourbon",
+          "ounces" : 2.5
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "rocks",
+      "id" : "boulevardier",
+      "name" : "Boulevardier",
+      "recipe" : [
+        {
+          "ingredientID" : "bourbon",
+          "ounces" : 1.25
+        },
+        {
+          "ingredientID" : "campari",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "vermouth-sweet",
+          "ounces" : 1
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "martini",
+      "id" : "martini-gin",
+      "name" : "Gin martini",
+      "recipe" : [
+        {
+          "ingredientID" : "gin",
+          "ounces" : 2.5
+        },
+        {
+          "ingredientID" : "vermouth-dry",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "martini",
+      "id" : "martini-vodka",
+      "name" : "Vodka martini",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 2.5
+        },
+        {
+          "ingredientID" : "vermouth-dry",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "martini",
+      "id" : "martini-dirty",
+      "name" : "Dirty martini",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 2.5
+        },
+        {
+          "ingredientID" : "vermouth-dry",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "olive-brine",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "martini-coffee",
+      "id" : "martini-espresso",
+      "name" : "Espresso martini",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "coffee-liqueur",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "espresso",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.25
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "martini",
+      "id" : "martini-lemon-drop",
+      "name" : "Lemon drop",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "triple-sec",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "lemon-juice",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.75
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "martini-red",
+      "id" : "cosmopolitan",
+      "name" : "Cosmopolitan",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "triple-sec",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "cranberry",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "rocks-red",
+      "id" : "negroni",
+      "name" : "Negroni",
+      "recipe" : [
+        {
+          "ingredientID" : "gin",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "campari",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "vermouth-sweet",
+          "ounces" : 1
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball",
+      "id" : "gin-tonic",
+      "name" : "Gin and tonic",
+      "recipe" : [
+        {
+          "ingredientID" : "gin",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "tonic",
+          "ounces" : 5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball",
+      "id" : "gin-tonic-diet",
+      "name" : "Gin and diet tonic",
+      "recipe" : [
+        {
+          "ingredientID" : "gin",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "tonic-diet",
+          "ounces" : 5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball",
+      "id" : "tom-collins",
+      "name" : "Tom Collins",
+      "recipe" : [
+        {
+          "ingredientID" : "gin",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "lemon-juice",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "club-soda",
+          "ounces" : 4
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "martini",
+      "id" : "gimlet",
+      "name" : "Gimlet",
+      "recipe" : [
+        {
+          "ingredientID" : "gin",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.75
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "flute",
+      "id" : "french-75",
+      "name" : "French 75",
+      "recipe" : [
+        {
+          "ingredientID" : "gin",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "lemon-juice",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "sparkling-wine",
+          "ounces" : 3
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball",
+      "id" : "vodka-soda",
+      "name" : "Vodka soda",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "club-soda",
+          "ounces" : 6
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball",
+      "id" : "vodka-tonic",
+      "name" : "Vodka tonic",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "tonic",
+          "ounces" : 6
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball-red",
+      "id" : "vodka-cranberry",
+      "name" : "Vodka cranberry",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "cranberry",
+          "ounces" : 5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "tropical",
+      "id" : "screwdriver",
+      "name" : "Screwdriver",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "orange-juice",
+          "ounces" : 6
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "tropical",
+      "id" : "greyhound",
+      "name" : "Greyhound",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "grapefruit-juice",
+          "ounces" : 5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "copper",
+      "id" : "moscow-mule",
+      "name" : "Moscow mule",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "ginger-beer",
+          "ounces" : 5
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball-red",
+      "id" : "bloody-mary",
+      "name" : "Bloody Mary",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "tomato-juice",
+          "ounces" : 5
+        },
+        {
+          "ingredientID" : "lemon-juice",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "rocks",
+      "id" : "white-russian",
+      "name" : "White Russian",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "coffee-liqueur",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "cream",
+          "ounces" : 1
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "rocks",
+      "id" : "black-russian",
+      "name" : "Black Russian",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "coffee-liqueur",
+          "ounces" : 1
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball",
+      "id" : "vodka-energy",
+      "name" : "Vodka and energy drink",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "energy-drink",
+          "ounces" : 8
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "tropical",
+      "id" : "sex-on-the-beach",
+      "name" : "Sex on the Beach",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "peach-schnapps",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "orange-juice",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "cranberry",
+          "ounces" : 2
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball-cola",
+      "id" : "rum-coke",
+      "name" : "Rum and cola",
+      "recipe" : [
+        {
+          "ingredientID" : "rum-white",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "cola",
+          "ounces" : 6
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball-cola",
+      "id" : "rum-diet",
+      "name" : "Rum and diet cola",
+      "recipe" : [
+        {
+          "ingredientID" : "rum-white",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "cola-diet",
+          "ounces" : 6
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "martini",
+      "id" : "daiquiri",
+      "name" : "Daiquiri",
+      "recipe" : [
+        {
+          "ingredientID" : "rum-white",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.75
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "tropical",
+      "id" : "daiquiri-strawberry",
+      "name" : "Frozen strawberry daiquiri",
+      "recipe" : [
+        {
+          "ingredientID" : "rum-white",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "strawberry-puree",
+          "ounces" : 4
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 1
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball",
+      "id" : "mojito",
+      "name" : "Mojito",
+      "recipe" : [
+        {
+          "ingredientID" : "rum-white",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "club-soda",
+          "ounces" : 3
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "tropical",
+      "id" : "pina-colada",
+      "name" : "Piña colada",
+      "recipe" : [
+        {
+          "ingredientID" : "rum-white",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "cream-of-coconut",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "pineapple-juice",
+          "ounces" : 3
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "tropical",
+      "id" : "mai-tai",
+      "name" : "Mai Tai",
+      "recipe" : [
+        {
+          "ingredientID" : "rum-dark",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "triple-sec",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball-cola",
+      "id" : "dark-stormy",
+      "name" : "Dark and stormy",
+      "recipe" : [
+        {
+          "ingredientID" : "rum-dark",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "ginger-beer",
+          "ounces" : 5
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "tropical",
+      "id" : "hurricane",
+      "name" : "Hurricane",
+      "recipe" : [
+        {
+          "ingredientID" : "rum-white",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "rum-dark",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "orange-juice",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "grenadine",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball-cola",
+      "id" : "long-island",
+      "name" : "Long Island iced tea",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "gin",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "rum-white",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "tequila",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "triple-sec",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "sour-mix",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "cola",
+          "ounces" : 2
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "wine-rose",
+      "id" : "aperol-spritz",
+      "name" : "Aperol spritz",
+      "recipe" : [
+        {
+          "ingredientID" : "aperol",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "sparkling-wine",
+          "ounces" : 3
+        },
+        {
+          "ingredientID" : "club-soda",
+          "ounces" : 1
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "flute",
+      "id" : "mimosa",
+      "name" : "Mimosa",
+      "recipe" : [
+        {
+          "ingredientID" : "sparkling-wine",
+          "ounces" : 3
+        },
+        {
+          "ingredientID" : "orange-juice",
+          "ounces" : 2
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "flute",
+      "id" : "bellini",
+      "name" : "Bellini",
+      "recipe" : [
+        {
+          "ingredientID" : "sparkling-wine",
+          "ounces" : 4
+        },
+        {
+          "ingredientID" : "peach-puree",
+          "ounces" : 2
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "wine-white",
+      "id" : "wine-spritzer",
+      "name" : "White wine spritzer",
+      "recipe" : [
+        {
+          "ingredientID" : "white-wine",
+          "ounces" : 4
+        },
+        {
+          "ingredientID" : "club-soda",
+          "ounces" : 3
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "martini",
+      "id" : "sidecar",
+      "name" : "Sidecar",
+      "recipe" : [
+        {
+          "ingredientID" : "brandy",
+          "ounces" : 2
+        },
+        {
+          "ingredientID" : "triple-sec",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "lemon-juice",
+          "ounces" : 0.75
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "rocks",
+      "id" : "amaretto-sour",
+      "name" : "Amaretto sour",
+      "recipe" : [
+        {
+          "ingredientID" : "amaretto",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "lemon-juice",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.25
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "copper",
+      "id" : "irish-coffee",
+      "name" : "Irish coffee",
+      "recipe" : [
+        {
+          "ingredientID" : "whiskey",
+          "ounces" : 1.5
+        },
+        {
+          "ingredientID" : "espresso",
+          "ounces" : 6
+        },
+        {
+          "ingredientID" : "simple-syrup",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "cream",
+          "ounces" : 1
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "rocks",
+      "id" : "mudslide",
+      "name" : "Mudslide",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "coffee-liqueur",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "irish-cream",
+          "ounces" : 1
+        },
+        {
+          "ingredientID" : "cream",
+          "ounces" : 1
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "shot",
+      "id" : "green-tea-shot",
+      "name" : "Green tea shot",
+      "recipe" : [
+        {
+          "ingredientID" : "whiskey",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "peach-schnapps",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "sour-mix",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "shot",
+      "id" : "kamikaze",
+      "name" : "Kamikaze shot",
+      "recipe" : [
+        {
+          "ingredientID" : "vodka",
+          "ounces" : 0.75
+        },
+        {
+          "ingredientID" : "triple-sec",
+          "ounces" : 0.5
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 0.5
+        }
+      ]
+    },
+    {
+      "category" : "cocktail",
+      "icon" : "highball-red",
+      "id" : "michelada",
+      "name" : "Michelada",
+      "recipe" : [
+        {
+          "ingredientID" : "beer",
+          "ounces" : 12
+        },
+        {
+          "ingredientID" : "clamato",
+          "ounces" : 4
+        },
+        {
+          "ingredientID" : "lime-juice",
+          "ounces" : 1
+        }
+      ]
+    }
+  ],
+  "format" : 1,
+  "ingredients" : [
+    {
+      "abv" : 40,
+      "caloriesPerOunce" : 65,
+      "id" : "vodka",
+      "name" : "Vodka"
+    },
+    {
+      "abv" : 40,
+      "caloriesPerOunce" : 65,
+      "id" : "gin",
+      "name" : "Gin"
+    },
+    {
+      "abv" : 40,
+      "caloriesPerOunce" : 65,
+      "id" : "rum-white",
+      "name" : "White rum"
+    },
+    {
+      "abv" : 40,
+      "caloriesPerOunce" : 65,
+      "id" : "rum-dark",
+      "name" : "Dark rum"
+    },
+    {
+      "abv" : 35,
+      "caloriesPerOunce" : 58,
+      "id" : "rum-spiced",
+      "name" : "Spiced rum"
+    },
+    {
+      "abv" : 21,
+      "caloriesPerOunce" : 51,
+      "id" : "rum-coconut",
+      "name" : "Coconut rum"
+    },
+    {
+      "abv" : 40,
+      "caloriesPerOunce" : 65,
+      "id" : "tequila",
+      "name" : "Tequila"
+    },
+    {
+      "abv" : 42,
+      "caloriesPerOunce" : 69,
+      "id" : "mezcal",
+      "name" : "Mezcal"
+    },
+    {
+      "abv" : 45,
+      "caloriesPerOunce" : 73,
+      "id" : "bourbon",
+      "name" : "Bourbon"
+    },
+    {
+      "abv" : 40,
+      "caloriesPerOunce" : 65,
+      "id" : "whiskey",
+      "name" : "Whiskey"
+    },
+    {
+      "abv" : 45,
+      "caloriesPerOunce" : 73,
+      "id" : "rye",
+      "name" : "Rye whiskey"
+    },
+    {
+      "abv" : 40,
+      "caloriesPerOunce" : 65,
+      "id" : "scotch",
+      "name" : "Scotch"
+    },
+    {
+      "abv" : 40,
+      "caloriesPerOunce" : 65,
+      "id" : "brandy",
+      "name" : "Brandy or cognac"
+    },
+    {
+      "abv" : 50,
+      "caloriesPerOunce" : 82,
+      "id" : "spirit-100",
+      "name" : "Any 100-proof liquor"
+    },
+    {
+      "abv" : 40,
+      "caloriesPerOunce" : 93,
+      "id" : "triple-sec",
+      "name" : "Triple sec or orange liqueur"
+    },
+    {
+      "abv" : 20,
+      "caloriesPerOunce" : 80,
+      "id" : "coffee-liqueur",
+      "name" : "Coffee liqueur"
+    },
+    {
+      "abv" : 17,
+      "caloriesPerOunce" : 93,
+      "id" : "irish-cream",
+      "name" : "Irish cream"
+    },
+    {
+      "abv" : 28,
+      "caloriesPerOunce" : 105,
+      "id" : "amaretto",
+      "name" : "Amaretto"
+    },
+    {
+      "abv" : 11,
+      "caloriesPerOunce" : 47,
+      "id" : "aperol",
+      "name" : "Aperol"
+    },
+    {
+      "abv" : 24,
+      "caloriesPerOunce" : 75,
+      "id" : "campari",
+      "name" : "Campari"
+    },
+    {
+      "abv" : 16,
+      "caloriesPerOunce" : 45,
+      "id" : "vermouth-sweet",
+      "name" : "Sweet vermouth"
+    },
+    {
+      "abv" : 18,
+      "caloriesPerOunce" : 34,
+      "id" : "vermouth-dry",
+      "name" : "Dry vermouth"
+    },
+    {
+      "abv" : 20,
+      "caloriesPerOunce" : 72,
+      "id" : "peach-schnapps",
+      "name" : "Peach schnapps"
+    },
+    {
+      "abv" : 25,
+      "caloriesPerOunce" : 100,
+      "id" : "creme-de-cacao",
+      "name" : "Crème de cacao"
+    },
+    {
+      "abv" : 25,
+      "caloriesPerOunce" : 105,
+      "id" : "creme-de-menthe",
+      "name" : "Crème de menthe"
+    },
+    {
+      "abv" : 20,
+      "caloriesPerOunce" : 78,
+      "id" : "elderflower",
+      "name" : "Elderflower liqueur"
+    },
+    {
+      "abv" : 32,
+      "caloriesPerOunce" : 100,
+      "id" : "maraschino",
+      "name" : "Maraschino liqueur"
+    },
+    {
+      "abv" : 24,
+      "caloriesPerOunce" : 85,
+      "id" : "blue-curacao",
+      "name" : "Blue curaçao"
+    },
+    {
+      "abv" : 38,
+      "caloriesPerOunce" : 105,
+      "id" : "sambuca",
+      "name" : "Sambuca"
+    },
+    {
+      "abv" : 35,
+      "caloriesPerOunce" : 103,
+      "id" : "herbal-liqueur",
+      "name" : "Herbal liqueur"
+    },
+    {
+      "abv" : 33,
+      "caloriesPerOunce" : 72,
+      "id" : "cinnamon-whisky",
+      "name" : "Cinnamon whisky"
+    },
+    {
+      "abv" : 28,
+      "caloriesPerOunce" : 100,
+      "id" : "limoncello",
+      "name" : "Limoncello"
+    },
+    {
+      "abv" : 13.5,
+      "caloriesPerOunce" : 25,
+      "id" : "red-wine",
+      "name" : "Red wine"
+    },
+    {
+      "abv" : 12.5,
+      "caloriesPerOunce" : 24,
+      "id" : "white-wine",
+      "name" : "White wine"
+    },
+    {
+      "abv" : 12,
+      "caloriesPerOunce" : 23,
+      "id" : "sparkling-wine",
+      "name" : "Sparkling wine"
+    },
+    {
+      "abv" : 5,
+      "caloriesPerOunce" : 12.8,
+      "id" : "beer",
+      "name" : "Beer"
+    },
+    {
+      "abv" : 5,
+      "caloriesPerOunce" : 8.3,
+      "id" : "hard-seltzer",
+      "name" : "Hard seltzer"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 0,
+      "id" : "ice",
+      "name" : "Water or melted ice"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 0,
+      "id" : "club-soda",
+      "name" : "Club soda or seltzer"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 10.4,
+      "id" : "tonic",
+      "name" : "Tonic water"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 0,
+      "id" : "tonic-diet",
+      "name" : "Diet tonic"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 11.7,
+      "id" : "cola",
+      "name" : "Cola"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 0,
+      "id" : "cola-diet",
+      "name" : "Diet cola"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 11.7,
+      "id" : "lemon-lime",
+      "name" : "Lemon-lime soda"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 11,
+      "id" : "ginger-ale",
+      "name" : "Ginger ale"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 0,
+      "id" : "ginger-ale-diet",
+      "name" : "Diet ginger ale"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 14,
+      "id" : "ginger-beer",
+      "name" : "Ginger beer"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 13,
+      "id" : "energy-drink",
+      "name" : "Energy drink"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 1,
+      "id" : "energy-drink-sf",
+      "name" : "Sugar-free energy drink"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 14,
+      "id" : "orange-juice",
+      "name" : "Orange juice"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 16.5,
+      "id" : "pineapple-juice",
+      "name" : "Pineapple juice"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 16,
+      "id" : "cranberry",
+      "name" : "Cranberry cocktail"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 12,
+      "id" : "grapefruit-juice",
+      "name" : "Grapefruit juice"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 12,
+      "id" : "grapefruit-soda",
+      "name" : "Grapefruit soda"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 5,
+      "id" : "tomato-juice",
+      "name" : "Tomato juice"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 7.5,
+      "id" : "clamato",
+      "name" : "Clam-tomato juice"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 8,
+      "id" : "lime-juice",
+      "name" : "Lime juice"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 7,
+      "id" : "lemon-juice",
+      "name" : "Lemon juice"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 14,
+      "id" : "lemonade",
+      "name" : "Lemonade"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 0,
+      "id" : "iced-tea",
+      "name" : "Unsweetened iced tea"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 11,
+      "id" : "sweet-tea",
+      "name" : "Sweet tea"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 70,
+      "id" : "simple-syrup",
+      "name" : "Simple syrup"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 120,
+      "id" : "agave",
+      "name" : "Agave nectar"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 90,
+      "id" : "honey-syrup",
+      "name" : "Honey syrup"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 106,
+      "id" : "grenadine",
+      "name" : "Grenadine"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 30,
+      "id" : "sour-mix",
+      "name" : "Sour mix"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 26,
+      "id" : "marg-mix",
+      "name" : "Margarita mix"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 15,
+      "id" : "peach-puree",
+      "name" : "Peach puree"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 20,
+      "id" : "strawberry-puree",
+      "name" : "Strawberry puree"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 120,
+      "id" : "cream-of-coconut",
+      "name" : "Cream of coconut"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 5.5,
+      "id" : "coconut-water",
+      "name" : "Coconut water"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 101,
+      "id" : "cream",
+      "name" : "Heavy cream"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 39,
+      "id" : "half-and-half",
+      "name" : "Half and half"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 15,
+      "id" : "milk",
+      "name" : "2% milk"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 1,
+      "id" : "espresso",
+      "name" : "Espresso or coffee"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 15,
+      "id" : "egg-white",
+      "name" : "Egg white"
+    },
+    {
+      "abv" : 0,
+      "caloriesPerOunce" : 3,
+      "id" : "olive-brine",
+      "name" : "Olive brine"
+    }
+  ],
+  "updated" : "2026-12-27",
+  "version" : 1
+}
