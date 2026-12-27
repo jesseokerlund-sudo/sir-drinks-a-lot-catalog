@@ -5,13 +5,14 @@ the open [drink suggestions](../../issues).
 
 ## What counts as confirmed
 
-- **Branded drinks:** ABV, serving size and calories must match the maker's own
-  page or label, or two independent sources that agree. Copies of the same
-  text count as one source.
+- **Branded drinks:** the drink must be shown to exist by a source that has
+  nothing to do with the suggestion, such as the maker's own page, a retailer or
+  an established beer reference. ABV and serving size must come from such sources too.
 - **Generic drinks:** values must fit a reputable nutrition or alcohol reference.
 - **Cocktails:** the recipe must appear in a reputable reference. ABV and
   calories are calculated from the ingredients.
-- **Missing calories:** a branded drink is not added with a guessed calorie count.
+- **Calories:** use the published count when there is one. Otherwise estimate it
+  from size and ABV, and say so in the update.
 - **Open Food Facts:** it can point to a drink, but its data is not copied here,
   because its database license has its own sharing terms.
 
@@ -34,6 +35,8 @@ the open [drink suggestions](../../issues).
 
 ## Every update
 
+- Confirmed drinks are published without waiting for approval, and the owner gets
+  a summary of what was added or changed.
 - Each added or changed drink is listed with its old and new values and the
   links that confirm it.
 - The file must pass the app's catalog checks before it is published.

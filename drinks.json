@@ -865,6 +865,231 @@
       "ounces" : 6
     },
     {
+      "abv" : 13.5,
+      "calories" : 122,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-cab-franc",
+      "name" : "Cabernet Franc",
+      "ounces" : 5
+    },
+    {
+      "abv" : 13.5,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-barbera",
+      "name" : "Barbera",
+      "ounces" : 5
+    },
+    {
+      "abv" : 14,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-petite-sirah",
+      "name" : "Petite Sirah",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 115,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-gamay",
+      "name" : "Beaujolais or Gamay",
+      "ounces" : 5
+    },
+    {
+      "abv" : 13.5,
+      "calories" : 129,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-mourvedre",
+      "name" : "Mourvèdre",
+      "ounces" : 5
+    },
+    {
+      "abv" : 11.5,
+      "calories" : 109,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-carignan",
+      "name" : "Carignan",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 118,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-blaufrankisch",
+      "name" : "Blaufränkisch or Lemberger",
+      "ounces" : 5
+    },
+    {
+      "abv" : 15,
+      "calories" : 130,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-grenache",
+      "name" : "Grenache or Garnacha",
+      "ounces" : 5
+    },
+    {
+      "abv" : 14,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-nebbiolo",
+      "name" : "Nebbiolo or Barolo",
+      "ounces" : 5
+    },
+    {
+      "abv" : 14,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-carmenere",
+      "name" : "Carménère",
+      "ounces" : 5
+    },
+    {
+      "abv" : 14,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-nero-davola",
+      "name" : "Nero d'Avola",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 117,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-montepulciano",
+      "name" : "Montepulciano",
+      "ounces" : 5
+    },
+    {
+      "abv" : 9,
+      "calories" : 117,
+      "category" : "wine",
+      "icon" : "wine-red",
+      "id" : "wine-lambrusco",
+      "name" : "Lambrusco",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 118,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-chenin-blanc",
+      "name" : "Chenin Blanc",
+      "ounces" : 5
+    },
+    {
+      "abv" : 13.5,
+      "calories" : 119,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-pinot-blanc",
+      "name" : "Pinot Blanc",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 121,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-semillon",
+      "name" : "Sémillon",
+      "ounces" : 5
+    },
+    {
+      "abv" : 11.5,
+      "calories" : 112,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-muller-thurgau",
+      "name" : "Müller-Thurgau",
+      "ounces" : 5
+    },
+    {
+      "abv" : 14,
+      "calories" : 125,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-viognier",
+      "name" : "Viognier",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 117,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-albarino",
+      "name" : "Albariño",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 117,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-gruner-veltliner",
+      "name" : "Grüner Veltliner",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 117,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-vermentino",
+      "name" : "Vermentino",
+      "ounces" : 5
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 117,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-torrontes",
+      "name" : "Torrontés",
+      "ounces" : 5
+    },
+    {
+      "abv" : 10,
+      "calories" : 100,
+      "category" : "wine",
+      "icon" : "wine-white",
+      "id" : "wine-vinho-verde",
+      "name" : "Vinho Verde",
+      "ounces" : 5
+    },
+    {
+      "abv" : 10,
+      "calories" : 106,
+      "category" : "wine",
+      "icon" : "wine-rose",
+      "id" : "wine-white-zinfandel",
+      "name" : "White Zinfandel",
+      "ounces" : 5
+    },
+    {
+      "abv" : 11,
+      "calories" : 106,
+      "category" : "wine",
+      "icon" : "flute",
+      "id" : "wine-cava",
+      "name" : "Cava",
+      "ounces" : 5
+    },
+    {
       "abv" : 40,
       "calories" : 97,
       "category" : "spirit",
@@ -2807,5 +3032,5 @@
     }
   ],
   "updated" : "2026-12-27",
-  "version" : 1
+  "version" : 2
 }

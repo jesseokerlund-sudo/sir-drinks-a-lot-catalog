@@ -23,8 +23,6 @@ body:
     attributes:
       label: Kind
       description: beer, wine, liquor, cocktail, seltzer or other
-    validations:
-      required: true
   - type: input
     id: abv
     attributes:
