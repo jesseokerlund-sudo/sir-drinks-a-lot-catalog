@@ -649,6 +649,2049 @@
       "ounces" : 12
     },
     {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "summit-lager",
+      "name" : "Summit Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 3.8,
+      "calories" : 100,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "summit-light-lager",
+      "name" : "Summit Light Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 95,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "summit-triumphant",
+      "name" : "Summit Triumphant Session IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.3,
+      "calories" : 190,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "summit-saga-ipa",
+      "name" : "Summit Saga IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.0,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "summit-saga-hazy-ipa",
+      "name" : "Summit Saga Hazy IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.4,
+      "calories" : 160,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "summit-great-northern-porter",
+      "name" : "Summit Great Northern Porter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "summit-hefeweizen",
+      "name" : "Summit Hefeweizen",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.7,
+      "calories" : 200,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "surly-furious",
+      "name" : "Surly Furious",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "surly-hell",
+      "name" : "Surly Hell",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.2,
+      "calories" : 215,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "surly-axe-man",
+      "name" : "Surly Axe Man IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "surly-xtra-citra",
+      "name" : "Surly Xtra-Citra",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "surly-grapefruit-supreme",
+      "name" : "Surly Grapefruit Supreme",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.2,
+      "calories" : 215,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "surly-mosh-pit",
+      "name" : "Surly Mosh Pit Hazy IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 180,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "surly-niiice",
+      "name" : "Surly This Beer Is Niiice",
+      "ounces" : 16
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 180,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "surly-dry-irish-stout",
+      "name" : "Surly Dry Irish Stout",
+      "ounces" : 16
+    },
+    {
+      "abv" : 9.2,
+      "calories" : 370,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "surly-abrasive",
+      "name" : "Surly Abrasive Double IPA",
+      "ounces" : 16
+    },
+    {
+      "abv" : 6.0,
+      "calories" : 180,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "surly-oktoberfest",
+      "name" : "Surly Oktoberfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 12.0,
+      "calories" : 360,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "surly-darkness-barrel-aged",
+      "name" : "Surly Darkness Barrel-Aged",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.8,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-firebrick",
+      "name" : "Schell's Firebrick",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.0,
+      "calories" : 180,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-mad-butcher",
+      "name" : "Schell's Mad Butcher IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.8,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-dark",
+      "name" : "Schell's Dark",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-no-frills-pils",
+      "name" : "Schell's No Frills Pils",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-deer-brand",
+      "name" : "Schell's Deer Brand",
+      "ounces" : 12
+    },
+    {
+      "abv" : 3.4,
+      "calories" : 85,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-light",
+      "name" : "Schell's Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.8,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-oktoberfest",
+      "name" : "Schell's Oktoberfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.0,
+      "calories" : 180,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-snowstorm",
+      "name" : "Schell's Snowstorm",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.1,
+      "calories" : 185,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-bock",
+      "name" : "Schell's Bock",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-lake-escape",
+      "name" : "Schell's Lake Escape",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.0,
+      "calories" : 180,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "schells-peanut-butter-porter",
+      "name" : "Schell's Peanut Butter Chocolate Porter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schells-sangria",
+      "name" : "Schell's Sangria",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "grain-belt-premium",
+      "name" : "Grain Belt Premium",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 100,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "grain-belt-premium-light",
+      "name" : "Grain Belt Premium Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "grain-belt-nordeast",
+      "name" : "Grain Belt Nordeast",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.6,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "grain-belt-blu",
+      "name" : "Grain Belt Blu",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.1,
+      "calories" : 155,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-glarus-spotted-cow",
+      "name" : "New Glarus Spotted Cow",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-glarus-moon-man",
+      "name" : "New Glarus Moon Man",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-glarus-two-women",
+      "name" : "New Glarus Two Women",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 120,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "new-glarus-belgian-red",
+      "name" : "New Glarus Wisconsin Belgian Red",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 120,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "new-glarus-raspberry-tart",
+      "name" : "New Glarus Raspberry Tart",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 99,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "leinenkugel-honey-lemon-light",
+      "name" : "Leinenkugel's Honey Lemon Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.0,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "leinenkugel-tropical-hazy-ipa",
+      "name" : "Leinenkugel's Tropical Hazy IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.3,
+      "calories" : 160,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "leinenkugel-legacy-ale",
+      "name" : "Leinenkugel's Legacy Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.8,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "bells-amber-ale",
+      "name" : "Bell's Amber Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.5,
+      "calories" : 285,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bells-big-hearted-ipa",
+      "name" : "Bell's Big Hearted IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.5,
+      "calories" : 225,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bells-hazy-hearted-ipa",
+      "name" : "Bell's Hazy Hearted IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 125,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bells-flyover-light-lager",
+      "name" : "Bell's Flyover Light Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.0,
+      "calories" : 180,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "bells-kalamazoo-stout",
+      "name" : "Bell's Kalamazoo Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.6,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "bells-porter",
+      "name" : "Bell's Porter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.8,
+      "calories" : 205,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bells-oberon-eclipse",
+      "name" : "Bell's Oberon Eclipse",
+      "ounces" : 12
+    },
+    {
+      "abv" : 10.0,
+      "calories" : 400,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bells-hopslam",
+      "name" : "Bell's Hopslam",
+      "ounces" : 16
+    },
+    {
+      "abv" : 5.8,
+      "calories" : 187,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "bells-best-brown-ale",
+      "name" : "Bell's Best Brown Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.1,
+      "calories" : 185,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "bells-special-double-cream-stout",
+      "name" : "Bell's Special Double Cream Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.5,
+      "calories" : 225,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "bells-christmas-ale",
+      "name" : "Bell's Christmas Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8.5,
+      "calories" : 255,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "founders-dirty-bastard",
+      "name" : "Founders Dirty Bastard",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8.3,
+      "calories" : 250,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "founders-breakfast-stout",
+      "name" : "Founders Breakfast Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.7,
+      "calories" : 200,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "shorts-huma-lupa-licious",
+      "name" : "Short's Huma Lupa Licious",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.8,
+      "calories" : 205,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-holland-tangerine-space-machine",
+      "name" : "New Holland Tangerine Space Machine",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.7,
+      "calories" : 290,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-holland-uber-space-machine",
+      "name" : "New Holland Uber Space Machine",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.8,
+      "calories" : 205,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-holland-peach-space-machine",
+      "name" : "New Holland Peach Space Machine",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-holland-juice-boost-space-machine",
+      "name" : "New Holland Juice Boost Space Machine",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.8,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "new-holland-the-poet",
+      "name" : "New Holland The Poet",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.0,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-holland-mad-hatter",
+      "name" : "New Holland Mad Hatter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-holland-ichabod",
+      "name" : "New Holland Ichabod",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-holland-cabin-fever",
+      "name" : "New Holland Cabin Fever",
+      "ounces" : 12
+    },
+    {
+      "abv" : 11.0,
+      "calories" : 330,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "new-holland-dragons-milk",
+      "name" : "New Holland Dragon's Milk",
+      "ounces" : 12
+    },
+    {
+      "abv" : 11.0,
+      "calories" : 330,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-holland-dragons-milk-tales-of-gold",
+      "name" : "New Holland Dragon's Milk Tales of Gold",
+      "ounces" : 12
+    },
+    {
+      "abv" : 11.0,
+      "calories" : 330,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-holland-dragons-milk-crimson-keep",
+      "name" : "New Holland Dragon's Milk Crimson Keep",
+      "ounces" : 12
+    },
+    {
+      "abv" : 11.0,
+      "calories" : 330,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "new-holland-dragons-milk-emerald-ipa",
+      "name" : "New Holland Dragon's Milk Emerald IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-dirty-blonde",
+      "name" : "Atwater Dirty Blonde",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "atwater-vanilla-java-porter",
+      "name" : "Atwater Vanilla Java Porter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 120,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-dirty-blonde-strawberry",
+      "name" : "Atwater Dirty Blonde Strawberry",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 120,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-dirty-blonde-peach",
+      "name" : "Atwater Dirty Blonde Peach",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.3,
+      "calories" : 190,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-detroit-city-juice",
+      "name" : "Atwater Detroit City Juice",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-pog-o-licious-ipa",
+      "name" : "Atwater POG-O-Licious IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.2,
+      "calories" : 275,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-detroit-hustles-harder-double-ipa",
+      "name" : "Atwater Detroit Hustles Harder Double IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 95,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-d-light",
+      "name" : "Atwater D Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-ipa",
+      "name" : "Atwater IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.9,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-whango",
+      "name" : "Atwater Whango",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.1,
+      "calories" : 185,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-bloktoberfest",
+      "name" : "Atwater Bloktoberfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-traverse-bay-cherry-wheat",
+      "name" : "Atwater Traverse Bay Cherry Wheat",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-detroit-pale-ale",
+      "name" : "Atwater Detroit Pale Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.9,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-lager",
+      "name" : "Atwater Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.8,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "atwater-purple-gang-pilsner",
+      "name" : "Atwater Purple Gang Pilsner",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.8,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "great-lakes-dortmunder-gold-lager",
+      "name" : "Great Lakes Dortmunder Gold Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.0,
+      "calories" : 180,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "great-lakes-edmund-fitzgerald-porter",
+      "name" : "Great Lakes Edmund Fitzgerald Porter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.1,
+      "calories" : 185,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "great-lakes-eliot-ness-amber-lager",
+      "name" : "Great Lakes Eliot Ness Amber Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.7,
+      "calories" : 230,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "great-lakes-commodore-perry-ipa",
+      "name" : "Great Lakes Commodore Perry IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.5,
+      "calories" : 225,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "great-lakes-christmas-ale",
+      "name" : "Great Lakes Christmas Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "great-lakes-oktoberfest",
+      "name" : "Great Lakes Oktoberfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.4,
+      "calories" : 160,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "great-lakes-mexican-lager-with-lime",
+      "name" : "Great Lakes Mexican Lager with Lime",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.7,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "great-lakes-73-kolsch",
+      "name" : "Great Lakes 73 Kölsch",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.0,
+      "calories" : 270,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "great-lakes-chillwave-double-ipa",
+      "name" : "Great Lakes Chillwave Double IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.1,
+      "calories" : 275,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "great-lakes-return-of-the-lake-erie-monster",
+      "name" : "Great Lakes Return of the Lake Erie Monster",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8.0,
+      "calories" : 240,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "great-lakes-nosferatu",
+      "name" : "Great Lakes Nosferatu",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.2,
+      "calories" : 215,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "rhinegeist-truth",
+      "name" : "Rhinegeist Truth",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.5,
+      "calories" : 285,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "rhinegeist-truth-bomb",
+      "name" : "Rhinegeist Truth Bomb",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "rhinegeist-half-truth",
+      "name" : "Rhinegeist Half Truth",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "rhinegeist-juicy-truth",
+      "name" : "Rhinegeist Juicy Truth",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.5,
+      "calories" : 285,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "rhinegeist-truthadelic",
+      "name" : "Rhinegeist Truthadelic",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.9,
+      "calories" : 205,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "madtree-psychopathy-ipa",
+      "name" : "MadTree Psychopathy IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-zombie-dust",
+      "name" : "3 Floyds Zombie Dust",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8.5,
+      "calories" : 255,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-zombie-ice",
+      "name" : "3 Floyds Zombie Ice",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.6,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-gumballhead",
+      "name" : "3 Floyds Gumballhead",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.0,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-turbo-reaper",
+      "name" : "3 Floyds Turbo Reaper",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.66,
+      "calories" : 200,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-alpha-king",
+      "name" : "3 Floyds Alpha King",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.5,
+      "calories" : 225,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-robert-the-bruce",
+      "name" : "3 Floyds Robert the Bruce",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-floyds-deluxe",
+      "name" : "3 Floyds Floyds Deluxe",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-lord-rear-admiral",
+      "name" : "3 Floyds Lord Rear Admiral",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.7,
+      "calories" : 230,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "3-floyds-wigsplitter",
+      "name" : "3 Floyds Wigsplitter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-calumet-queen",
+      "name" : "3 Floyds Calumet Queen",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.2,
+      "calories" : 185,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-munsterfest",
+      "name" : "3 Floyds Munsterfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.0,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-broodoo",
+      "name" : "3 Floyds Broodoo",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.3,
+      "calories" : 220,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "3-floyds-alpha-klaus",
+      "name" : "3 Floyds Alpha Klaus",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.8,
+      "calories" : 295,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-apocalypse-cow",
+      "name" : "3 Floyds Apocalypse Cow",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.4,
+      "calories" : 280,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-dreadnaught",
+      "name" : "3 Floyds Dreadnaught",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8.1,
+      "calories" : 245,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-warmullet",
+      "name" : "3 Floyds Warmullet",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.5,
+      "calories" : 225,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-rye-da-tiger",
+      "name" : "3 Floyds Rye Da Tiger",
+      "ounces" : 12
+    },
+    {
+      "abv" : 10.5,
+      "calories" : 315,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "3-floyds-permanent-funeral",
+      "name" : "3 Floyds Permanent Funeral",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.3,
+      "calories" : 160,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-sunlight-cream-ale",
+      "name" : "Sun King Sunlight Cream Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-orange-vanilla-cream-ale",
+      "name" : "Sun King Orange Vanilla Cream Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.7,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-wee-mac",
+      "name" : "Sun King Wee Mac",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.7,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-osiris-pale-ale",
+      "name" : "Sun King Osiris Pale Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-pachanga",
+      "name" : "Sun King Pachanga",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-gfj-ipa",
+      "name" : "Sun King GFJ IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.8,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-indianapolis-brewing-company-lager",
+      "name" : "Sun King Indianapolis Brewing Company Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.1,
+      "calories" : 96,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-premium-light-lager",
+      "name" : "Sun King Premium Light Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 125,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-lemon-shandy",
+      "name" : "Sun King Lemon Shandy",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-oktoberfest",
+      "name" : "Sun King Oktoberfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.2,
+      "calories" : 185,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "sun-king-salted-caramel-brownie-porter",
+      "name" : "Sun King Salted Caramel Brownie Porter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sun-king-gene-keadys-play-hard-lager",
+      "name" : "Sun King Gene Keady's Play Hard Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.7,
+      "calories" : 200,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-anti-hero-ipa",
+      "name" : "Revolution Anti-Hero IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.3,
+      "calories" : 220,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-hazy-hero",
+      "name" : "Revolution Hazy-Hero",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8.0,
+      "calories" : 240,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-west-coast-hero",
+      "name" : "Revolution West Coast-Hero",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.0,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-citra-hero",
+      "name" : "Revolution Citra-Hero",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.8,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-cold-time",
+      "name" : "Revolution Cold Time",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-fist-city",
+      "name" : "Revolution Fist City",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-rev-pils",
+      "name" : "Revolution Rev Pils",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-freedom-of-speach",
+      "name" : "Revolution Freedom of Speach",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.3,
+      "calories" : 160,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-sun-crusher",
+      "name" : "Revolution Sun Crusher",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.7,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-oktoberfest",
+      "name" : "Revolution Oktoberfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-fistmas",
+      "name" : "Revolution Fistmas",
+      "ounces" : 12
+    },
+    {
+      "abv" : 15.0,
+      "calories" : 450,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "revolution-straight-jacket",
+      "name" : "Revolution Straight Jacket",
+      "ounces" : 12
+    },
+    {
+      "abv" : 14.8,
+      "calories" : 445,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "revolution-deths-tar",
+      "name" : "Revolution Deth's Tar",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.2,
+      "calories" : 155,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "half-acre-daisy-cutter",
+      "name" : "Half Acre Daisy Cutter",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 100,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "half-acre-light",
+      "name" : "Half Acre Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.7,
+      "calories" : 200,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "half-acre-bodem",
+      "name" : "Half Acre Bodem",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "half-acre-pony",
+      "name" : "Half Acre Pony",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "half-acre-waybird",
+      "name" : "Half Acre WayBird",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.8,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "half-acre-slow-melt",
+      "name" : "Half Acre Slow Melt",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.8,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "half-acre-lager-town",
+      "name" : "Half Acre Lager Town",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.7,
+      "calories" : 200,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "half-acre-vallejo",
+      "name" : "Half Acre Vallejo",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.4,
+      "calories" : 130,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "boulevard-unfiltered-wheat",
+      "name" : "Boulevard Unfiltered Wheat",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 100,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "boulevard-light",
+      "name" : "Boulevard Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.4,
+      "calories" : 160,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "boulevard-pale-ale",
+      "name" : "Boulevard Pale Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.7,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "boulevard-single-wide-ipa",
+      "name" : "Boulevard Single Wide IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "boulevard-southwest-blvd",
+      "name" : "Boulevard Southwest BLVD",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.9,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "boulevard-dry-stout",
+      "name" : "Boulevard Dry Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 125,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "boulevard-berry-noir",
+      "name" : "Boulevard Berry Noir",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.9,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "boulevard-space-camper-cosmic-ipa",
+      "name" : "Boulevard Space Camper Cosmic IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.5,
+      "calories" : 285,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "boulevard-quantum-hop-imperial-ipa",
+      "name" : "Boulevard Quantum Hop Imperial IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.0,
+      "calories" : 270,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "boulevard-juice-nova-ipa",
+      "name" : "Boulevard Juice Nova IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8.5,
+      "calories" : 255,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "boulevard-tank-7",
+      "name" : "Boulevard Tank 7",
+      "ounces" : 12
+    },
+    {
+      "abv" : 10.2,
+      "calories" : 305,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "boulevard-the-sixth-glass",
+      "name" : "Boulevard The Sixth Glass",
+      "ounces" : 12
+    },
+    {
+      "abv" : 12.2,
+      "calories" : 365,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "boulevard-bourbon-barrel-quad",
+      "name" : "Boulevard Bourbon Barrel Quad",
+      "ounces" : 12
+    },
+    {
+      "abv" : 11.8,
+      "calories" : 355,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "boulevard-whiskey-barrel-stout",
+      "name" : "Boulevard Whiskey Barrel Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.8,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "boulevard-irish-ale",
+      "name" : "Boulevard Irish Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.9,
+      "calories" : 175,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "boulevard-bobs-47",
+      "name" : "Boulevard Bob's '47",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.8,
+      "calories" : 235,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "boulevard-nutcracker",
+      "name" : "Boulevard Nutcracker",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 125,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "boulevard-easy-orange",
+      "name" : "Boulevard Easy Orange",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.4,
+      "calories" : 130,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "schlafly-pale-ale",
+      "name" : "Schlafly Pale Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.8,
+      "calories" : 145,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "schlafly-kolsch",
+      "name" : "Schlafly Kölsch",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "schlafly-just-a-bit-hazy-ipa",
+      "name" : "Schlafly Just A Bit Hazy IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.7,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "schlafly-oatmeal-stout",
+      "name" : "Schlafly Oatmeal Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.7,
+      "calories" : 170,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "schlafly-coffee-stout",
+      "name" : "Schlafly Coffee Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "schlafly-oktoberfest",
+      "name" : "Schlafly Oktoberfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.1,
+      "calories" : 125,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schlafly-raspberry-hefeweizen",
+      "name" : "Schlafly Raspberry Hefeweizen",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "schlafly-summer-lager",
+      "name" : "Schlafly Summer Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "schlafly-white-lager",
+      "name" : "Schlafly White Lager",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "4-hands-city-wide",
+      "name" : "4 Hands City Wide",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 105,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "4-hands-city-wide-light",
+      "name" : "4 Hands City Wide Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "4-hands-city-wide-stout",
+      "name" : "4 Hands City Wide Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "4-hands-city-pilsner",
+      "name" : "4 Hands City Pilsner",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.0,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "4-hands-incarnation-ipa",
+      "name" : "4 Hands Incarnation IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.0,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "4-hands-octohaze",
+      "name" : "4 Hands OctoHaze",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "4-hands-stride",
+      "name" : "4 Hands Stride",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 260,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "4-hands-bright-vibes",
+      "name" : "4 Hands Bright Vibes",
+      "ounces" : 16
+    },
+    {
+      "abv" : 7.1,
+      "calories" : 215,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "4-hands-absence-of-light",
+      "name" : "4 Hands Absence of Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "4-hands-chocolate-milk-stout",
+      "name" : "4 Hands Chocolate Milk Stout",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.0,
+      "calories" : 180,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "4-hands-pumpkin-ale",
+      "name" : "4 Hands Pumpkin Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "4-hands-oktoberfest",
+      "name" : "4 Hands Oktoberfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.1,
+      "calories" : 205,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "urban-chestnut-zwickel",
+      "name" : "Urban Chestnut Zwickel",
+      "ounces" : 16
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 100,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "urban-chestnut-zwickel-light",
+      "name" : "Urban Chestnut Zwickel Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 200,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "urban-chestnut-schnickelfritz",
+      "name" : "Urban Chestnut Schnickelfritz",
+      "ounces" : 16
+    },
+    {
+      "abv" : 5.4,
+      "calories" : 215,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "urban-chestnut-stammtisch",
+      "name" : "Urban Chestnut Stammtisch",
+      "ounces" : 16
+    },
+    {
+      "abv" : 4.8,
+      "calories" : 190,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "urban-chestnut-dorfbier",
+      "name" : "Urban Chestnut Dorfbier",
+      "ounces" : 16
+    },
+    {
+      "abv" : 8.0,
+      "calories" : 320,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "urban-chestnut-stlipa",
+      "name" : "Urban Chestnut STLIPA",
+      "ounces" : 16
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 190,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "urban-chestnut-urban-underdog",
+      "name" : "Urban Chestnut Urban Underdog",
+      "ounces" : 16
+    },
+    {
+      "abv" : 6.6,
+      "calories" : 200,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "urban-chestnut-squirrel-werks-hazy-ipa",
+      "name" : "Urban Chestnut Squirrel Werks Hazy IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.6,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "urban-chestnut-annies-irish-red",
+      "name" : "Urban Chestnut Annie's Irish Red",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.4,
+      "calories" : 160,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "urban-chestnut-o-katz-oktoberfest",
+      "name" : "Urban Chestnut O-Katz Oktoberfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.0,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "mothers-lil-helper",
+      "name" : "Mother's Lil' Helper",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "mothers-three-blind-mice",
+      "name" : "Mother's Three Blind Mice",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "mothers-step-dude",
+      "name" : "Mother's Step Dude",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 195,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "mothers-sunshine-chugsuckle",
+      "name" : "Mother's Sunshine Chugsuckle",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "mothers-oktoberfest",
+      "name" : "Mother's Oktoberfest",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.0,
+      "calories" : 180,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "mothers-winter-grind",
+      "name" : "Mother's Winter Grind",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 165,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "walnut-river-warbeard-irish-red",
+      "name" : "Walnut River Warbeard Irish Red",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.7,
+      "calories" : 230,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "walnut-river-high-beam",
+      "name" : "Walnut River High Beam",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "walnut-river-teter-rock",
+      "name" : "Walnut River Teter Rock",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.0,
+      "calories" : 150,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "tallgrass-buffalo-sweat",
+      "name" : "Tallgrass Buffalo Sweat",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.2,
+      "calories" : 155,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "tallgrass-8-bit-pale-ale",
+      "name" : "Tallgrass 8-Bit Pale Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.3,
+      "calories" : 130,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "tallgrass-raspberry-jam",
+      "name" : "Tallgrass Raspberry Jam",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.2,
+      "calories" : 135,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "goose-island-312-urban-wheat",
+      "name" : "Goose Island 312 Urban Wheat",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.9,
+      "calories" : 206,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "goose-island-ipa",
+      "name" : "Goose Island IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.2,
+      "calories" : 155,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "goose-island-full-pocket-pilsner",
+      "name" : "Goose Island Full Pocket Pilsner",
+      "ounces" : 12
+    },
+    {
+      "abv" : 14.8,
+      "calories" : 370,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "goose-island-bourbon-county-stout",
+      "name" : "Goose Island Bourbon County Stout",
+      "ounces" : 10
+    },
+    {
+      "abv" : 4.0,
+      "calories" : 99,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "destihl-normal-beer",
+      "name" : "Destihl Normal Beer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.2,
+      "calories" : 155,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "destihl-here-gose-nothin",
+      "name" : "Destihl Here Gose Nothin'",
+      "ounces" : 12
+    },
+    {
+      "abv" : 8.5,
+      "calories" : 255,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "destihl-deadhead-haze-of-the-dead",
+      "name" : "Destihl Deadhead Haze of the Dead",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.0,
+      "calories" : 210,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "destihl-deadhead-ipa",
+      "name" : "Destihl Deadhead IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7.4,
+      "calories" : 220,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "destihl-deadhead-tourbus-hazy-ipa",
+      "name" : "Destihl Deadhead TourBus Hazy IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.4,
+      "calories" : 190,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "destihl-hawaii-five-ale",
+      "name" : "Destihl Hawaii Five Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.2,
+      "calories" : 155,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "destihl-weissenheimer-hefeweizen",
+      "name" : "Destihl Weissenheimer Hefeweizen",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.2,
+      "calories" : 155,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "destihl-suckerpunch-dill-pickle-sour",
+      "name" : "Destihl SuckerPunch Dill Pickle Sour",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.4,
+      "calories" : 160,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "goose-island-green-line-pale-ale",
+      "name" : "Goose Island Green Line Pale Ale",
+      "ounces" : 12
+    },
+    {
+      "abv" : 6.8,
+      "calories" : 205,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "goose-island-hazy-beer-hug",
+      "name" : "Goose Island Hazy Beer Hug",
+      "ounces" : 12
+    },
+    {
+      "abv" : 9.9,
+      "calories" : 295,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "goose-island-tropical-beer-hug",
+      "name" : "Goose Island Tropical Beer Hug",
+      "ounces" : 12
+    },
+    {
       "abv" : 13.5,
       "calories" : 125,
       "category" : "wine",
@@ -3041,5 +5084,5 @@
     }
   ],
   "updated" : "2026-12-27",
-  "version" : 3
+  "version" : 4
 }
