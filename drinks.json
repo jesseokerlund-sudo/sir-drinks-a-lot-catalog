@@ -640,6 +640,15 @@
       "ounces" : 12
     },
     {
+      "abv" : 5.1,
+      "calories" : 160,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "summit-epa",
+      "name" : "Summit Extra Pale Ale",
+      "ounces" : 12
+    },
+    {
       "abv" : 13.5,
       "calories" : 125,
       "category" : "wine",
@@ -3032,5 +3041,5 @@
     }
   ],
   "updated" : "2026-12-27",
-  "version" : 2
+  "version" : 3
 }
