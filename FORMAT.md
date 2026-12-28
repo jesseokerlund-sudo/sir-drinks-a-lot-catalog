@@ -20,6 +20,13 @@ It then has one of these:
 - `recipe`, a list of `ingredientID` and `ounces`. The app works out the size, strength and calories, which must
   land in the same ranges.
 
+A drink can also have:
+
+| Field | Meaning |
+|---|---|
+| `estimated` | `true` when `calories` was worked out from size and strength. Leave it out when the figure is published. |
+| `brewery` | The brewery's name as people look for it, such as `Summit`, spelled the same on all its beers. The app groups beers by it. |
+
 Calories can't be less than 90% of what the alcohol alone contains, which is about 1.63 per fluid ounce for each 1% ABV.
 
 **Ids are permanent.** Favorites and past entries point at them, so never rename or reuse one. They can't start with

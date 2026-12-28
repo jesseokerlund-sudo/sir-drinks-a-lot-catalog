@@ -47,6 +47,9 @@ def problems(data):
         need(drink.get("category") in CATEGORIES, f"{name}: unknown category {drink.get('category')}")
         need(drink.get("icon") in ICONS, f"{name}: unknown icon {drink.get('icon')}")
         seen.add(name)
+        need("estimated" not in drink or isinstance(drink["estimated"], bool), f"{name}: estimated must be true or false")
+        need("brewery" not in drink or (isinstance(drink["brewery"], str) and drink["brewery"].strip()),
+             f"{name}: brewery must be text")
         if "recipe" in drink:
             parts = drink["recipe"]
             missing = [p.get("ingredientID") for p in parts if p.get("ingredientID") not in ingredients]
