@@ -547,7 +547,7 @@
     {
       "abv" : 4.4,
       "brewery" : "Modelo",
-      "calories" : 145,
+      "calories" : 143,
       "category" : "beer",
       "icon" : "can",
       "id" : "modelo-especial",
@@ -672,7 +672,7 @@
     {
       "abv" : 4.5,
       "brewery" : "Yuengling",
-      "calories" : 140,
+      "calories" : 141,
       "category" : "beer",
       "icon" : "bottle",
       "id" : "yuengling",
@@ -7001,13 +7001,13 @@
     {
       "abv" : 7.0,
       "brewery" : "Maine Beer Company",
-      "calories" : 210,
+      "calories" : 295,
       "category" : "beer",
       "estimated" : true,
       "icon" : "bottle",
       "id" : "maine-beer-company-lunch",
       "name" : "Maine Beer Company Lunch",
-      "ounces" : 12
+      "ounces" : 16.9
     },
     {
       "abv" : 5.2,
@@ -8156,13 +8156,13 @@
     {
       "abv" : 7.0,
       "brewery" : "Other Half",
-      "calories" : 210,
+      "calories" : 280,
       "category" : "beer",
       "estimated" : true,
       "icon" : "can",
       "id" : "other-half-green-city",
       "name" : "Other Half Green City",
-      "ounces" : 12
+      "ounces" : 16
     },
     {
       "abv" : 6.4,
@@ -8286,13 +8286,13 @@
     {
       "abv" : 9.2,
       "brewery" : "New Trail",
-      "calories" : 275,
+      "calories" : 370,
       "category" : "beer",
       "estimated" : true,
       "icon" : "can",
       "id" : "new-trail-double-broken-heels",
       "name" : "New Trail Double Broken Heels",
-      "ounces" : 12
+      "ounces" : 16
     },
     {
       "abv" : 6.2,
@@ -8506,13 +8506,13 @@
     {
       "abv" : 6.6,
       "brewery" : "Kane",
-      "calories" : 200,
+      "calories" : 265,
       "category" : "beer",
       "estimated" : true,
       "icon" : "can",
       "id" : "kane-head-high",
       "name" : "Kane Head High",
-      "ounces" : 12
+      "ounces" : 16
     },
     {
       "abv" : 8.2,
@@ -13400,13 +13400,13 @@
     {
       "abv" : 9.5,
       "brewery" : "Melvin",
-      "calories" : 285,
+      "calories" : 380,
       "category" : "beer",
       "estimated" : true,
       "icon" : "can",
       "id" : "melvin-citradamus",
       "name" : "Melvin Citradamus",
-      "ounces" : 12
+      "ounces" : 16
     },
     {
       "abv" : 6.0,
@@ -18667,13 +18667,13 @@
     {
       "abv" : 6.0,
       "brewery" : "Great Notion",
-      "calories" : 180,
+      "calories" : 240,
       "category" : "beer",
       "estimated" : true,
       "icon" : "can",
       "id" : "great-notion-blueberry-muffin",
       "name" : "Great Notion Blueberry Muffin",
-      "ounces" : 12
+      "ounces" : 16
     },
     {
       "abv" : 7.0,
@@ -23964,6 +23964,274 @@
       "ounces" : 12
     },
     {
+      "abv" : 4.1,
+      "brewery" : "Keystone",
+      "calories" : 101,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "keystone-light",
+      "name" : "Keystone Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.5,
+      "brewery" : "Icehouse",
+      "calories" : 153,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "icehouse",
+      "name" : "Icehouse",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "brewery" : "Miller",
+      "calories" : 144,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "miller-genuine-draft",
+      "name" : "Miller Genuine Draft",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.1,
+      "brewery" : "Milwaukee's Best",
+      "calories" : 96,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "milwaukees-best-light",
+      "name" : "Milwaukee's Best Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.9,
+      "brewery" : "Milwaukee's Best",
+      "calories" : 148,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "milwaukees-best-ice",
+      "name" : "Milwaukee's Best Ice",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "brewery" : "Hamm's",
+      "calories" : 142,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "hamms",
+      "name" : "Hamm's",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.9,
+      "brewery" : "Olde English",
+      "calories" : 161,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "olde-english-800",
+      "name" : "Olde English 800",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5.6,
+      "brewery" : "Mickey's",
+      "calories" : 157,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "mickeys",
+      "name" : "Mickey's",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "brewery" : "Sol",
+      "calories" : 138,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sol",
+      "name" : "Sol",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "brewery" : "Molson",
+      "calories" : 143,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "molson-canadian",
+      "name" : "Molson Canadian",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "brewery" : "Foster's",
+      "calories" : 146,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "fosters",
+      "name" : "Foster's",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.4,
+      "brewery" : "Pilsner Urquell",
+      "calories" : 149,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "pilsner-urquell",
+      "name" : "Pilsner Urquell",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0.4,
+      "brewery" : "Coors",
+      "calories" : 41,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "coors-edge",
+      "name" : "Coors Edge",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0.5,
+      "brewery" : "Athletic",
+      "calories" : 65,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "athletic-run-wild",
+      "name" : "Athletic Run Wild IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0.5,
+      "brewery" : "Athletic",
+      "calories" : 45,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "athletic-upside-dawn",
+      "name" : "Athletic Upside Dawn Golden",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0.5,
+      "brewery" : "Athletic",
+      "calories" : 70,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "athletic-free-wave",
+      "name" : "Athletic Free Wave Hazy IPA",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0.5,
+      "brewery" : "Athletic",
+      "calories" : 25,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "athletic-lite",
+      "name" : "Athletic Lite",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0.5,
+      "brewery" : "Athletic",
+      "calories" : 90,
+      "category" : "beer",
+      "icon" : "stout",
+      "id" : "athletic-all-out",
+      "name" : "Athletic All Out Extra Dark",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0.5,
+      "brewery" : "Athletic",
+      "calories" : 60,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "athletic-atletica",
+      "name" : "Athletic Atletica",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0,
+      "calories" : 69,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "heineken-0-0",
+      "name" : "Heineken 0.0",
+      "ounces" : 11.2
+    },
+    {
+      "abv" : 0.5,
+      "brewery" : "Corona",
+      "calories" : 60,
+      "category" : "beer",
+      "icon" : "bottle",
+      "id" : "corona-non-alcoholic",
+      "name" : "Corona Non-Alcoholic",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0,
+      "brewery" : "Budweiser",
+      "calories" : 50,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "budweiser-zero",
+      "name" : "Budweiser Zero",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0,
+      "calories" : 29,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "michelob-ultra-zero",
+      "name" : "Michelob Ultra Zero",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4,
+      "brewery" : "Modelo",
+      "calories" : 90,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "modelo-oro",
+      "name" : "Modelo Oro",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.9,
+      "brewery" : "Sapporo",
+      "calories" : 140,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "sapporo-premium",
+      "name" : "Sapporo Premium",
+      "ounces" : 12
+    },
+    {
+      "abv" : 3.5,
+      "brewery" : "Modelo",
+      "calories" : 120,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "modelo-chelada-limon-y-sal",
+      "name" : "Modelo Chelada Limón y Sal",
+      "ounces" : 12
+    },
+    {
+      "abv" : 0.5,
+      "brewery" : "Blue Moon",
+      "calories" : 80,
+      "category" : "beer",
+      "icon" : "can",
+      "id" : "blue-moon-non-alcoholic",
+      "name" : "Blue Moon Non-Alcoholic",
+      "ounces" : 12
+    },
+    {
       "abv" : 13.5,
       "calories" : 125,
       "category" : "wine",
@@ -24424,6 +24692,106 @@
       "ounces" : 5
     },
     {
+      "abv" : 12.5,
+      "calories" : 117,
+      "category" : "wine",
+      "estimated" : true,
+      "icon" : "wine-red",
+      "id" : "wine-dolcetto",
+      "name" : "Dolcetto",
+      "ounces" : 5
+    },
+    {
+      "abv" : 5.5,
+      "calories" : 115,
+      "category" : "wine",
+      "estimated" : true,
+      "icon" : "wine-white",
+      "id" : "wine-moscato-dasti",
+      "name" : "Moscato d'Asti",
+      "ounces" : 5
+    },
+    {
+      "abv" : 7.5,
+      "calories" : 115,
+      "category" : "wine",
+      "estimated" : true,
+      "icon" : "flute",
+      "id" : "wine-asti",
+      "name" : "Asti Spumante",
+      "ounces" : 5
+    },
+    {
+      "abv" : 6.5,
+      "calories" : 115,
+      "category" : "wine",
+      "estimated" : true,
+      "icon" : "wine-red",
+      "id" : "wine-brachetto",
+      "name" : "Brachetto d'Acqui",
+      "ounces" : 5
+    },
+    {
+      "abv" : 16,
+      "calories" : 140,
+      "category" : "wine",
+      "estimated" : true,
+      "icon" : "wine-red",
+      "id" : "wine-amarone",
+      "name" : "Amarone",
+      "ounces" : 5
+    },
+    {
+      "abv" : 10,
+      "calories" : 125,
+      "category" : "wine",
+      "estimated" : true,
+      "icon" : "wine-red",
+      "id" : "wine-muscadine",
+      "name" : "Muscadine",
+      "ounces" : 5
+    },
+    {
+      "abv" : 20,
+      "calories" : 155,
+      "category" : "wine",
+      "estimated" : true,
+      "icon" : "wine-red",
+      "id" : "wine-madeira",
+      "name" : "Madeira",
+      "ounces" : 3.5
+    },
+    {
+      "abv" : 20,
+      "calories" : 155,
+      "category" : "wine",
+      "estimated" : true,
+      "icon" : "wine-red",
+      "id" : "wine-marsala",
+      "name" : "Marsala",
+      "ounces" : 3.5
+    },
+    {
+      "abv" : 18,
+      "calories" : 102,
+      "category" : "wine",
+      "estimated" : true,
+      "icon" : "wine-white",
+      "id" : "wine-vermouth-dry",
+      "name" : "Dry vermouth",
+      "ounces" : 3
+    },
+    {
+      "abv" : 16,
+      "calories" : 135,
+      "category" : "wine",
+      "estimated" : true,
+      "icon" : "wine-red",
+      "id" : "wine-vermouth-sweet",
+      "name" : "Sweet vermouth",
+      "ounces" : 3
+    },
+    {
       "abv" : 40,
       "calories" : 97,
       "category" : "spirit",
@@ -24747,6 +25115,161 @@
       "id" : "kombucha-hard",
       "name" : "Hard kombucha",
       "ounces" : 12
+    },
+    {
+      "abv" : 4.7,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "topo-chico-hard-seltzer",
+      "name" : "Topo Chico Hard Seltzer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 165,
+      "category" : "seltzer",
+      "icon" : "can",
+      "id" : "redds-hard-apple",
+      "name" : "Redd's Hard Apple",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "high-noon",
+      "name" : "High Noon Vodka Seltzer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "happy-dad",
+      "name" : "Happy Dad Hard Seltzer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "seltzer",
+      "id" : "nutrl",
+      "name" : "NUTRL Vodka Seltzer",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "can",
+      "id" : "surfside-iced-tea",
+      "name" : "Surfside Iced Tea + Vodka",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 194,
+      "category" : "seltzer",
+      "icon" : "can",
+      "id" : "twisted-tea",
+      "name" : "Twisted Tea Original",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4,
+      "calories" : 110,
+      "category" : "seltzer",
+      "icon" : "can",
+      "id" : "twisted-tea-light",
+      "name" : "Twisted Tea Light",
+      "ounces" : 12
+    },
+    {
+      "abv" : 4.8,
+      "calories" : 100,
+      "category" : "seltzer",
+      "icon" : "margarita",
+      "id" : "cayman-jack-margarita-zero",
+      "name" : "Cayman Jack Margarita Zero Sugar",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 170,
+      "category" : "seltzer",
+      "icon" : "can",
+      "id" : "simply-spiked-lemonade",
+      "name" : "Simply Spiked Lemonade",
+      "ounces" : 12
+    },
+    {
+      "abv" : 5,
+      "calories" : 220,
+      "category" : "seltzer",
+      "icon" : "can",
+      "id" : "mikes-hard-lemonade",
+      "name" : "Mike's Hard Lemonade",
+      "ounces" : 11.2
+    },
+    {
+      "abv" : 8,
+      "calories" : 395,
+      "category" : "seltzer",
+      "icon" : "can",
+      "id" : "mikes-harder-lemonade",
+      "name" : "Mike's Harder Lemonade",
+      "ounces" : 16
+    },
+    {
+      "abv" : 4.5,
+      "calories" : 220,
+      "category" : "seltzer",
+      "icon" : "bottle",
+      "id" : "smirnoff-ice",
+      "name" : "Smirnoff Ice",
+      "ounces" : 11.2
+    },
+    {
+      "abv" : 5,
+      "calories" : 200,
+      "category" : "seltzer",
+      "icon" : "bottle",
+      "id" : "woodchuck-amber",
+      "name" : "Woodchuck Amber Cider",
+      "ounces" : 12
+    },
+    {
+      "abv" : 12.5,
+      "calories" : 375,
+      "category" : "seltzer",
+      "estimated" : true,
+      "icon" : "margarita",
+      "id" : "cutwater-lime-margarita",
+      "name" : "Cutwater Lime Margarita",
+      "ounces" : 12
+    },
+    {
+      "abv" : 7,
+      "calories" : 140,
+      "category" : "seltzer",
+      "icon" : "highball-cola",
+      "id" : "jack-and-coke-zero-can",
+      "name" : "Jack Daniel's & Coca-Cola Zero Sugar",
+      "ounces" : 12
+    },
+    {
+      "abv" : 15,
+      "calories" : 250,
+      "category" : "seltzer",
+      "estimated" : true,
+      "icon" : "can",
+      "id" : "buzzballz",
+      "name" : "BuzzBallz",
+      "ounces" : 6.8
     },
     {
       "category" : "cocktail",
@@ -26366,6 +26889,6 @@
       "name" : "Olive brine"
     }
   ],
-  "updated" : "2026-12-28",
-  "version" : 15
+  "updated" : "2027-01-01",
+  "version" : 16
 }
